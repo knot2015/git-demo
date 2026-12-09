@@ -9,6 +9,8 @@ public class helloworld {
 
     public void printMessage(String message){
         System.out.println("message = " + message);
+        System.out.println("hotfix-bug already fixed");
+
     }
 
 }
